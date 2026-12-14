@@ -1,0 +1,75 @@
+
+{
+  "http": {
+    "timeout": 15000,
+    "maxRedirects": 5,
+    "userAgent": "StudentResearchCrawler/1.0 (Educational Project)",
+    "headers": {
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    }
+  },
+  "crawler": {
+    "maxPages": 100,
+    "concurrency": 2,
+    "requestDelay": 2000,
+    "maxRetries": 3,
+    "retryBackoff": 1000,
+    "maxUrlLength": 2048,
+    "maxQueryParameters": 15,
+    "maxRedirects": 5
+  },
+  "fetchMethods": {
+    "preferred": "HTTP",
+    "browserLikeHttp": true,
+    "headlessBrowser": true,
+    "allowEscalation": true
+  },
+  "browser": {
+    "headless": true,
+    "timeout": 30000
+  },
+  "proxies": {
+    "enabled": false,
+    "escalationEnabled": false,
+    "types": {
+      "NONE": {
+        "url": "",
+        "pricePerGB": 0
+      },
+      "DATACENTER": {
+        "url": "",
+        "pricePerGB": 1.5
+      },
+      "RESIDENTIAL": {
+        "url": "",
+        "pricePerGB": 5
+      },
+      "MOBILE": {
+        "url": "",
+        "pricePerGB": 10
+      }
+    }
+  },
+  "output": {
+    "directory": "./output"
+  },
+  "traps": {
+    "enabled": true,
+    "blockedQueryParameters": [
+      "sessionid",
+      "session_id",
+      "sid"
+    ],
+    "maxRepeatedPathSegments": 5
+  },
+  "targetedMode": {
+    "products": {
+      "enabled": true,
+      "urlPatterns": [
+        "/product/",
+        "/products/",
+        "/item/"
+      ]
+    }
+  }
+}

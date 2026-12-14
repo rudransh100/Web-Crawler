@@ -1,0 +1,26 @@
+{
+  "urls_found": 5172,
+  "pages_saved": 5162,
+  "duplicates": 0,
+  "blocked": 0,
+  "disallowed": 0,
+  "trap_skipped": 0,
+  "failed": 10,
+  "total_requests": 5226,
+  "total_bytes": 5592552,
+  "time_taken_seconds": 11837.004,
+  "requests_by_fetch_method": {
+    "HTTP": 5226
+  },
+  "bytes_by_fetch_method": {
+    "HTTP": 5592552
+  },
+  "requests_by_proxy_type": {
+    "NONE": 5226
+  },
+  "bytes_by_proxy_type": {
+    "NONE": 5592552
+  },
+  "estimated_proxy_cost": 0,
+  "stop_reason": "QUEUE_EMPTY"
+}

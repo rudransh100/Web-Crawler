@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Keep sample manifest and report; omit bulky downloaded HTML pages.
+output/pages/*
+!output/manifest.jsonl
+!output/report.json
+output/state.db*
+playwright-report/
+test-results/
+
+.DS_Store
+Thumbs.db
