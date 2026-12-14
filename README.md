@@ -213,6 +213,27 @@ The completed sample crawl in the submitted output directory reported:
 
 `QUEUE_EMPTY` means the crawl stopped after its discovered URL queue was exhausted. Ten URL attempts were recorded as failed; therefore, the report does not claim that every request succeeded.
 
+### Important: Resume and Output Directory
+
+Each crawl should use its own output directory.
+
+- To start a new crawl, use a new or empty output directory.
+- To resume an existing crawl, use `--resume` with the same starting URL, output directory, and target mode.
+- The crawler prevents accidentally overwriting existing crawl data.
+
+Example:
+
+```powershell
+# Start a new crawl
+node crawl.js --start-url https://books.toscrape.com --out ./books-output
+
+# Resume the same crawl
+node crawl.js --start-url https://books.toscrape.com --out ./books-output --resume
+
+# Crawl a different website
+node crawl.js --start-url https://web-scraping.dev --out ./web-output
+```
+
 ## 7. Targeted mode: products
 
 Use:
